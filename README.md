@@ -25,4 +25,4 @@ exit
 
 - [Parsing](minishell/parsing/) handles tokenization, quoting, and environment expansion.
 - [Execution](minishell/execution/) handles processes, pipes, redirections, heredocs, and signals. Built-ins include `cd`, `echo`, `env`, `exit`, `export`, `pwd`, and `unset`.
-- [Commit history](../../commits/main/) records contributions to the collaborative project.
+- [Commit history](https://github.com/el-ouajid/MiniShell/commits/main/) records contributions to the collaborative project.
